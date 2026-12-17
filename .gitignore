@@ -1,0 +1,19 @@
+# Large raw datasets (exceed GitHub 100 MB limit; re-download via scripts)
+data/creditcard.csv
+data/phishing_site_urls.csv
+data/ecommerce_transactions.csv
+data/uploaded/
+*.tmp.csv
+
+# Python caches and local virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE and OS files
+.vscode/
+.DS_Store
+Thumbs.db
