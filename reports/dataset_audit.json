@@ -1,0 +1,9 @@
+{
+  "total_rows": 284807,
+  "total_columns": 31,
+  "missing_values": 0,
+  "duplicate_rows": 1081,
+  "genuine_count": 284315,
+  "fraud_count": 492,
+  "fraud_percentage": 0.1727485630620034
+}
