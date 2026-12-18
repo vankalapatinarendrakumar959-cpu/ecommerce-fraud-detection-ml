@@ -134,7 +134,7 @@ def build_html():
 </head>
 <body>
   <div class="wrap">
-    <h1>Adaptive Transaction Fraud &amp; Phishing Link Verifier (Classical ML Only)</h1>
+    <h1>Adaptive E-Commerce Transaction Fraud Detection & Phishing Link Verification (Classical ML Only)</h1>
     <p style="color:#94a3b8">Active Transaction Model: <strong id="activeModel">{champ_name}</strong> | Dataset Rows: {audit.get('total_rows', 0):,} | Adaptive Cutoff: <strong id="activeCutoff">{cutoff_pct}</strong></p>
 
     <div class="grid4">
