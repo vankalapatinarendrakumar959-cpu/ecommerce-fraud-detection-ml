@@ -31,19 +31,6 @@ The system combines classical ML algorithms, adaptive decision thresholds, and U
 - **Live Web Dashboard:** Interactive interface for transaction scoring and URL verification.
 - **Model Persistence:** Uses pre-trained `.joblib` models for cloud deployment.
 
-##  Live Application
-
-**Live Dashboard:** https://ecommerce-fraud-detection-ml.onrender.com
-
-The deployed application supports:
-- Transaction fraud prediction.
-- Fraud probability and risk scoring.
-- Phishing URL verification.
-- CSV upload and batch analysis.
-
-*Note: The free Render instance may take approximately 50 seconds or more to wake up after inactivity.*
-
----
 
 ##  Project Architecture & Workflow
 
