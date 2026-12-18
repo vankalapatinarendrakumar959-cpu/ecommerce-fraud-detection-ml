@@ -74,17 +74,6 @@ The project follows a modular Machine Learning pipeline.
 | HistGradientBoosting | Gradient boosting classification |
 
 
-### Phishing URL Detection
-
-Uses a Logistic Regression classifier with:
-
-- TF-IDF character n-gram features.
-- 16 lexical URL features.
-- URL pattern and structural analysis.
-- Probability-based classification.
-
----
-
 ##  Experimental Results
 
 ### Transaction Fraud Detection
@@ -132,32 +121,6 @@ Evaluation on 56,962 untouched test transactions, including 98 fraud cases.
 4. Review individual transaction predictions and risk scores.
 
 *Use synthetic or authorized test data for demonstrations.*
-
-##  Application Screenshots
-
-Add screenshots of your actual deployed application in the repository's `screenshots/` folder.
-
-Suggested screenshots:
-
-| Screenshot | Description |
-|---|---|
-| `dashboard.png` | Main application dashboard |
-| `fraud-detection.png` | Transaction fraud prediction |
-| `phishing-detection.png` | Phishing URL verification |
-| `csv-upload.png` | CSV upload and batch verification |
-| `results.png` | Prediction results and risk scores |
-
-Example Markdown to display them:
-
-```markdown
-![Dashboard](screenshots/dashboard.png)
-
-![Fraud Detection](screenshots/fraud-detection.png)
-
-![Phishing Detection](screenshots/phishing-detection.png)
-
-![CSV Verification](screenshots/csv-upload.png)
-```
 
 ##  Repository Structure
 
