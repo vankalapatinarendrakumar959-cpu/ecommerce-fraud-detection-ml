@@ -37,31 +37,26 @@ The system combines classical ML algorithms, adaptive decision thresholds, and U
 The project follows a modular Machine Learning pipeline.
 
 ```text
-          Input Data
-              |
-      +-------+-------+
-      |               |
- Transaction Data   URL Data
-      |               |
- Data Preprocessing  URL Feature
-      |              Extraction
-      |               |
-      v               v
- Classical ML      TF-IDF + Lexical
- Models             Features
-      |               |
-      v               v
- Fraud Prediction  Phishing Prediction
-      |               |
- Threshold Tuning    URL Risk Result
-      |               |
-      +-------+-------+
-              |
-       Risk Assessment
-              |
-       Web Dashboard
-              |
-       Final Prediction
+                      Input Data
+                 |
+        +--------+--------+
+        |                 |
+ Transaction Data      URL Data
+        |                 |
+ Preprocessing       URL Feature Extraction
+        |                 |
+ Fraud ML Models     TF-IDF + Lexical Features
+        |                 |
+ Threshold-Based     Phishing Classifier
+ Prediction                |
+        |                 |
+        +--------+--------+
+                 |
+          Risk Assessment
+                 |
+           Web Dashboard
+                 |
+          Final Results
 ```
 
 ### Workflow
@@ -75,7 +70,6 @@ The project follows a modular Machine Learning pipeline.
 7. Accept new transactions and URLs through the web dashboard.
 
 ##  Machine Learning Algorithms
-
 ### Transaction Fraud Detection
 
 | Algorithm | Purpose |
@@ -84,11 +78,6 @@ The project follows a modular Machine Learning pipeline.
 | Random Forest | Ensemble-based fraud classification |
 | HistGradientBoosting | Gradient boosting classification |
 
-**Additional techniques:**
-- Stratified 60/20/20 train-validation-test split.
-- Class imbalance handling using balanced class weights.
-- Validation-based threshold optimization.
-- Precision, Recall, F1-score, PR-AUC and False Positive Rate evaluation.
 
 ### Phishing URL Detection
 
@@ -128,19 +117,6 @@ Evaluation on 56,962 untouched test transactions, including 98 fraud cases.
 *Results are from the project's offline experimental evaluation, not a guarantee of live production performance.*
 
 ---
-
-## Live Application Demonstration
-
-Test the deployed application here:
-
-**[👉 OPEN LIVE APPLICATION](https://ecommerce-fraud-detection-ml.onrender.com)**
-
-### Demonstration 1: Transaction Fraud Detection
-
-1. Open the live dashboard.
-2. Enter transaction details or use the available sample data.
-3. Run the fraud prediction.
-4. Review the predicted class, fraud probability, risk tier, and recommended action.
 
 ### Demonstration 2: Phishing URL Verification
 
@@ -222,37 +198,6 @@ fraud_detection_ml/
 └── README.md
 ```
 
-## ⚙️ Run Locally
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/vankalapatinarendrakumar959-cpu/ecommerce-fraud-detection-ml.git
-cd ecommerce-fraud-detection-ml
-```
-
-**2. Install dependencies**
-
-```bash
-pip install -r requirements.txt
-```
-
-**3. Start the application**
-
-```bash
-python app.py
-```
-
-**4. Open the dashboard**
-
-http://127.0.0.1:5000
-
-**5. Run the test suite**
-
-```bash
-python -m unittest tests/test_pipeline.py -v
-```
-
 ##  Cloud Deployment
 
 The project is deployed using **Render** and connected to the GitHub repository.
@@ -283,25 +228,12 @@ The project is deployed using **Render** and connected to the GitHub repository.
 - Build fraud analytics dashboards and historical reports.
 - Explore deployment using scalable cloud infrastructure.
 
-##  Project Information
+### Demonstration 1: Transaction Fraud Detection
 
-**Project Title:** Adaptive E-Commerce Transaction Fraud Detection & Phishing Link Verification
+1. Enter the required transaction details.
+2. Submit the transaction for analysis.
+3. Review the predicted fraud probability and classification.
 
-**Domain:** Machine Learning | Cybersecurity | Financial Fraud Detection
-
-**Technology Stack:**
-- Python
-- Scikit-learn
-- Pandas & NumPy
-- Matplotlib & Seaborn
-- TF-IDF
-- Flask / Python Web Server
-- GitHub
-- Render
-
-**Project Type:** Academic / Applied Machine Learning Project
-
----
 
 <p align="center">
 
