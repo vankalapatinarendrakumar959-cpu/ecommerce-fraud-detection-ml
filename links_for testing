@@ -1,0 +1,51 @@
+genuine links for testing
+--------------------------
+
+1	https://www.google.com/
+2	https://www.wikipedia.org/
+3	https://www.microsoft.com/
+4	https://www.apple.com/
+5	https://www.amazon.com/
+6	https://www.github.com/
+7	https://www.python.org/
+8	https://www.mozilla.org/
+9	https://www.un.org/
+10	https://www.nasa.gov/
+11	https://example.com/account
+12	https://docs.python.org/3/library/
+13	https://support.microsoft.com/
+14	https://www.gov.uk/
+15	https://www.iana.org/domains/reserved
+16	https://www.openstreetmap.org/
+17	https://www.archive.org/
+18	https://www.w3.org/standards/
+19	https://www.kernel.org/
+20	https://www.example.org/help/contact
+
+
+----------------------------------------------------
+
+
+phishing links for testing
+----------------------------
+
+1	http://secure-account-verification.example/login
+2	http://paypal-update-session.example/confirm
+3	http://banking-alert-password-reset.example/verify
+4	http://192.0.2.1/login/secure-account
+5	http://198.51.100.24/verify/card-details
+6	https://microsoft.security-check.example/signin
+7	http://appleid-unlock.example/account/recovery
+8	https://wallet-support-urgent.example/restore
+9	http://invoice-payment-overdue.example/pay-now
+10	https://delivery-fee-confirmation.example/track
+11	http://login.verify-user.example/session/update
+12	https://account-suspended-warning.example/identity
+13	http://free-gift-prize-claim.example/winner
+14	https://password-expired-reset.example/auth
+15	http://secure-bank-login.example/customer/validate
+16	https://crypto-wallet-recovery.example/seed/submit
+17	http://198.51.100.77/webmail/login
+18	https://support-ticket-urgent.example/attachment
+19	http://tax-refund-claim.example/refund/status
+20	https://verify-payment-method.example/billing
