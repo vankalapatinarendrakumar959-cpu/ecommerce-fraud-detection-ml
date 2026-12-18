@@ -6,11 +6,6 @@
 
 **[OPEN LIVE FRAUD DETECTION DASHBOARD](https://ecommerce-fraud-detection-ml.onrender.com)**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Render-success?style=for-the-badge&logo=render)](https://ecommerce-fraud-detection-ml.onrender.com)
-[![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python)](https://www.python.org/)
-[![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Scikit--learn-orange?style=for-the-badge)](https://scikit-learn.org/)
-[![Deployment](https://img.shields.io/badge/Deployment-Live-brightgreen?style=for-the-badge)](https://ecommerce-fraud-detection-ml.onrender.com)
-
 </p>
 
 ##  Project Overview
@@ -37,7 +32,7 @@ The system combines classical ML algorithms, adaptive decision thresholds, and U
 The project follows a modular Machine Learning pipeline.
 
 ```text
-                      Input Data
+             Input Data
                  |
         +--------+--------+
         |                 |
@@ -117,6 +112,11 @@ Evaluation on 56,962 untouched test transactions, including 98 fraud cases.
 *Results are from the project's offline experimental evaluation, not a guarantee of live production performance.*
 
 ---
+### Demonstration 1: Transaction Fraud Detection
+
+1. Enter the required transaction details.
+2. Submit the transaction for analysis.
+3. Review the predicted fraud probability and classification.
 
 ### Demonstration 2: Phishing URL Verification
 
@@ -227,13 +227,6 @@ The project is deployed using **Render** and connected to the GitHub repository.
 - Add user authentication and role-based access.
 - Build fraud analytics dashboards and historical reports.
 - Explore deployment using scalable cloud infrastructure.
-
-### Demonstration 1: Transaction Fraud Detection
-
-1. Enter the required transaction details.
-2. Submit the transaction for analysis.
-3. Review the predicted fraud probability and classification.
-
 
 <p align="center">
 
